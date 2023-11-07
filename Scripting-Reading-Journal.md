@@ -1,0 +1,10 @@
+-The Command prompt is program that emulates the input field in a text-based interface that allows ease of access. 
+- The best way to move between files in command prompt is to use the cd command followed by the directory or file name that you wish to move to.
+- The MD command will make a directory in a specific path on your computer.
+- The RD command will remove/delete specified directories.
+- Like the RD command the Del command will delete files on a device. The Erase command will do the same thing.
+-  The type command will display the contents of a file.
+- The best way to copy files in the command prompt is to use the copy command. The syntax is “copy c:\filename”
+- The Attrib command will delete and set file attributes from within the command prompt.
+- It is beneficial to learn commands because it can allow you learn things about your device and do things to it that are otherwise unavailable such as see your IP address or schedule updates or programs to run at certain times.
+- Powershell is the big brother of the command prompt allowing for more access and the ability to use Cmdlets which are premade mini scripts that will allow for more automation on your computer.
