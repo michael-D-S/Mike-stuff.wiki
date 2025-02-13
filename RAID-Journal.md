@@ -1,4 +1,6 @@
+Michael Sargent
 
+# Tech Journal:
  Seagate IronWolf Pro 22TB HDD, speed=7200 RPM, price=$409.99 
   4TB KingSpec M.2 2280, speed= up to 7400 MB/s, write speed up to 6600MB/s, SSD
 Price= $179.99
