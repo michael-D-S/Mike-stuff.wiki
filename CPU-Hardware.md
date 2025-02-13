@@ -1,4 +1,6 @@
- 
+
+# Specs:
+
 1.61 GHz
 L1 384 KB, L2 1.5 MB, L3 12.0 MB
 Up to 128 GB of DDR4 RAM
