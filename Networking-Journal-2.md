@@ -1,3 +1,6 @@
+Michael Sargent
+
+# Tech Journal:
 Process Name: The name the program or the application goes by.
 Process ID: The ID associated with the program.
 Protocol: What protocol is being used.
