@@ -1,5 +1,7 @@
 
+Michael Sargent
 
+# Tech Journal:
 Process: An instance held by the CPU, a program that is running.
 TID: Thread ID
  Thread: the smallest sequence of instructions that a computer can execute.
