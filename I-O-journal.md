@@ -1,3 +1,6 @@
+Michael Sargent
+
+# Tech Journal:
 1. Performance Monitor: It is a program that allows you to monitor and view real time data about your system such as data usage and you can specify what you want monitored.
 2. Interrupt Requests: It is a signal that is sent to the processor that stops a program to wait for an input from an input device to continue processing.
 3. I/O port: They are ports that allow different devices such as monitors, mice, keyboards, speakers, microphones…, or any other device that can receive an input or can produce and output to communicate with the processor.
